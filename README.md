@@ -45,8 +45,6 @@ grep -n '^deb' /etc/apt/sources.list 2>/dev/null
 
 | 脚本 / 项目 | 适用性 | 说明 |
 | --- | --- | --- |
-| `xj888xj/ubuntu-onekey` | ❌ 不推荐用于 Ubuntu 24.04+ | 主要修改 `/etc/apt/sources.list`，对 deb822 格式可能静默失效 |
-| `sneeuw8/Linux_scripts` 中的 `Ubuntu_source.sh` | ❌ 不推荐用于 Ubuntu 24.04+ | 同上，未适配 `ubuntu.sources` |
 | `beacon8/aliyun-apt-switch` | ✅ 推荐 | 支持传统格式和 deb822 格式，带预览和回滚 |
 | `Titiuu/wsl-mirror` | ✅ 推荐，WSL 专用 | 自动区分 Ubuntu 22.04 与 24.04+，可同步处理 pip/npm 源 |
 | `LinuxMirrors` | ✅ 备选 | 维护活跃的通用镜像切换脚本 |
